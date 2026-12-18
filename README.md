@@ -5,8 +5,7 @@ React (Vite) frontend for the FSD-11 Submission Review Management System. It con
 ## Live Deployment
 
 - **Frontend (Vercel):** https://project-submission-review-managemen-nine.vercel.app
-- **Backend API (Render):** https://project-submissionreviewmanagementsystem.onrender.com
-- **Backend Swagger UI:** https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/
+- **Backend API (Render):** [https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/](https://project-submissionreviewmanagementsystem.onrender.com/swagger-ui/index.html#/)
 
 ## Application Pages
 
